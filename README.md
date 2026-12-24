@@ -58,10 +58,5 @@ java FileName
 B.Tech CSE (AI & ML)<br>
 Amrita Vishwa Vidyapeetham, Amaravati Campus
 
----
 
-<div align="center">
 
-⭐ **If you find this repository helpful, consider giving it a star!** ⭐
-
-</div>
