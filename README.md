@@ -11,26 +11,6 @@ A collection of Java programming lab exercises and practical implementations cov
 - Methods
 - Classes and object-oriented programming
  
-## File Status
- 
-| No. | File Name | Topic | Status |
-|-----|-----------|-------|--------|
-| 1 | `FileName.java` | Add topic | ⬜ Not started |
-| 2 | `FileName.java` | Add topic | ⬜ Not started |
-| 3 | `FileName.java` | Add topic | ⬜ Not started |
- 
-**Status key:** ✅ Completed  |  🟡 In progress  |  ⬜ Not started
- 
-## How to Run
- 
-1. Install the Java Development Kit (JDK).
-2. Open a terminal in the folder containing the program.
-3. Compile and run it, replacing `FileName` with the name of the file:
- 
-```bash
-javac FileName.java
-java FileName
-```
  
 ## Author
  
