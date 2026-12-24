@@ -26,24 +26,7 @@ A collection of Java programming lab exercises and practical implementations cov
 | 🛠️ Methods | Writing reusable blocks of code |
 | 🏛️ Classes and OOP | Classes, objects and object-oriented principles |
 
-## 🚀 Getting Started
 
-**Prerequisite:** Java Development Kit (JDK) installed.
-
-Check your installation:
-
-```bash
-javac -version
-```
-
-Download or clone this repository, open the program's folder in a terminal, then compile and run it:
-
-```bash
-javac FileName.java
-java FileName
-```
-
-> Replace `FileName` with the name of the program you want to run.
 
 ## 🎯 Learning Goals
 
